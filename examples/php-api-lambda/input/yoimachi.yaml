@@ -1,0 +1,15 @@
+version: 2
+
+workspaces:
+  prod:
+    destination: aws-lambda
+    domain: api.example.com
+    app:
+      type: php-api
+      runtime: bref-php
+      application_path: ../application
+      document_root: public
+      entrypoint: public/index.php
+      php_version: "8.3"
+    env:
+      APP_ENV: prod

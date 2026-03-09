@@ -1,0 +1,13 @@
+name: traefik
+kind: module
+description: Traefik reverse proxy with SSL support.
+inputs:
+  - name
+  - domain
+requires:
+  - network
+provides:
+  - reverse_proxy
+supported_destinations:
+  docker:
+    terraform_source: ./terraform/docker

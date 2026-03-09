@@ -1,0 +1,22 @@
+name: symfony-web
+kind: stack
+description: Symfony web application with optional cache, database and workers.
+supported_destinations:
+  - docker
+  - aws-lambda
+defaults:
+  app:
+    runtime: frankenphp
+    document_root: public
+    entrypoint: public/index.php
+base_modules:
+  - network
+  - web-php
+optional_services:
+  postgres:
+    module: postgres
+  redis:
+    module: redis
+optional_workers:
+  messenger:
+    module: worker-messenger

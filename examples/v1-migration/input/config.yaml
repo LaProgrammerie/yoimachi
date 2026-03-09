@@ -1,0 +1,21 @@
+default:
+  provider: docker
+  domain: myapp.local
+  modules:
+    function-php:
+      name: myapp
+      application-path: ../application
+      document-root: public
+      handler: public/index.php
+      php-version: "8.1"
+
+prod:
+  provider: aws
+  domain: myapp.example.com
+  modules:
+    function-php:
+      name: myapp
+      application-path: ../application
+      document-root: public
+      handler: public/index.php
+      php-version: "8.1"

@@ -1,0 +1,16 @@
+name: web-php
+kind: module
+description: PHP web runtime with HTTP entrypoint.
+inputs:
+  - application_path
+  - document_root
+  - entrypoint
+  - php_version
+requires: []
+provides:
+  - http_endpoint
+supported_destinations:
+  docker:
+    terraform_source: ./terraform/docker
+  aws-lambda:
+    terraform_source: ./terraform/aws-lambda

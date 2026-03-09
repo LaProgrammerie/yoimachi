@@ -1,0 +1,20 @@
+version: 2
+
+workspaces:
+  local:
+    destination: docker
+    domain: myapp.local
+    app:
+      type: symfony
+      runtime: frankenphp
+      application_path: ../application
+      document_root: public
+      entrypoint: public/index.php
+      php_version: "8.3"
+    services:
+      postgres:
+        enabled: true
+      redis:
+        enabled: true
+    env:
+      APP_ENV: dev

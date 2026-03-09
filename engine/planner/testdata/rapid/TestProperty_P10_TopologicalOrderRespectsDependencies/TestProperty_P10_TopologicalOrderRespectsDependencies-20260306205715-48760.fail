@@ -1,0 +1,39 @@
+# 2026/03/06 20:57:15.632445 [TestProperty_P10_TopologicalOrderRespectsDependencies] [rapid] draw num_nodes: 3
+# 2026/03/06 20:57:15.632450 [TestProperty_P10_TopologicalOrderRespectsDependencies] [rapid] draw mod_perm: []string{"network", "web-php", "postgres", "redis", "traefik"}
+# 2026/03/06 20:57:15.632488 [TestProperty_P10_TopologicalOrderRespectsDependencies] [rapid] draw extra_provides_0: false
+# 2026/03/06 20:57:15.632489 [TestProperty_P10_TopologicalOrderRespectsDependencies] [rapid] draw dag_req_1: 0
+# 2026/03/06 20:57:15.632490 [TestProperty_P10_TopologicalOrderRespectsDependencies] [rapid] draw extra_provides_1: false
+# 2026/03/06 20:57:15.632490 [TestProperty_P10_TopologicalOrderRespectsDependencies] [rapid] draw dag_req_2: 2
+# 2026/03/06 20:57:15.632491 [TestProperty_P10_TopologicalOrderRespectsDependencies] [rapid] draw dag_req_idx_2_0: 0
+# 2026/03/06 20:57:15.632492 [TestProperty_P10_TopologicalOrderRespectsDependencies] [rapid] draw dag_req_idx_2_1: 0
+# 2026/03/06 20:57:15.632492 [TestProperty_P10_TopologicalOrderRespectsDependencies] [rapid] draw extra_provides_2: false
+# 2026/03/06 20:57:15.632495 [TestProperty_P10_TopologicalOrderRespectsDependencies] Plan failed: topological sort failed: cycle detected in dependency graph: could not complete topological sort
+# 
+v0.4.8#13950996899915507854
+0x0
+0x0
+0x1
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0
+0x1f2b5a0e61c3a6
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0

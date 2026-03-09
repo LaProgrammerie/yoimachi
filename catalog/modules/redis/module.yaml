@@ -1,0 +1,12 @@
+name: redis
+kind: module
+description: Redis cache service.
+inputs:
+  - name
+provides:
+  - cache
+supported_destinations:
+  docker:
+    terraform_source: ./terraform/docker
+  aws:
+    terraform_source: ./terraform/aws

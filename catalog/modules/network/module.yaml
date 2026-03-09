@@ -1,0 +1,10 @@
+name: network
+kind: module
+description: Docker network for project isolation.
+inputs:
+  - name
+provides:
+  - network
+supported_destinations:
+  docker:
+    terraform_source: ./terraform/docker

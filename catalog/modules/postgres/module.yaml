@@ -1,0 +1,12 @@
+name: postgres
+kind: module
+description: PostgreSQL database service.
+inputs:
+  - name
+provides:
+  - database
+supported_destinations:
+  docker:
+    terraform_source: ./terraform/docker
+  aws:
+    terraform_source: ./terraform/aws

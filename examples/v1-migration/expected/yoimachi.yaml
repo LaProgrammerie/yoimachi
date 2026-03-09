@@ -1,0 +1,20 @@
+version: 2
+workspaces:
+  default:
+    destination: docker
+    domain: myapp.local
+    app:
+      type: symfony
+      application_path: ../application
+      document_root: public
+      entrypoint: public/index.php
+      php_version: "8.1"
+  prod:
+    destination: aws-lambda
+    domain: myapp.example.com
+    app:
+      type: symfony
+      application_path: ../application
+      document_root: public
+      entrypoint: public/index.php
+      php_version: "8.1"

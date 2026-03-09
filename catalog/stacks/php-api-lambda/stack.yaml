@@ -1,0 +1,17 @@
+name: php-api-lambda
+kind: stack
+description: PHP API deployed as AWS Lambda function.
+supported_destinations:
+  - aws-lambda
+defaults:
+  app:
+    runtime: bref-php
+    document_root: public
+    entrypoint: public/index.php
+base_modules:
+  - web-php
+optional_services:
+  postgres:
+    module: postgres
+  redis:
+    module: redis
